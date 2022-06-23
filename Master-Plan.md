@@ -1,16 +1,16 @@
-# Premise: 
+##  Premise: 
 
 You wake up after a blood curdling scream is heard nearby, you crawl out of your tent and now must investigate or escape with your life
 
-# Environment 
+##  Environment 
 
 A national forest with the remains of a former WWII era army base in the center of it, inspired by Camp Hale, the center of it contains a restricted area full of old ruins from the base. There are some outlying areas like several camping grounds, some national forest service buildings, and a radio building and mast on top of a nearby hill. 
 
-# Equipment
+##  Equipment
 
 The player can pick up and use flares to drive off the entities, and a two-way radio to tell when some of them are nearby. 
 
-# Enemies
+##  Enemies
 
 There are 4 enemy types in progress:
 
